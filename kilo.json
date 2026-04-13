@@ -1,0 +1,12 @@
+{
+  "plugin": ["@composio/openclaw-plugin"],
+  "plugins": {
+    "entries": {
+      "composio": {
+        "config": {
+          "consumerKey": "ck_LF6ljLfN43O__ECwEzw2"
+        }
+      }
+    }
+  }
+}
